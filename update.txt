@@ -1,0 +1,2 @@
+version=1.1.0.0
+url=https://github.com/Elmahdy2020/testupdateapp/releases/download/v3.0.0/FDToolV3.0.0.zip
